@@ -6,7 +6,7 @@ I'm a 19-year-old aspiring web developer from PhnomPenh, Cambodia 🇰🇭, pass
 
 ## 🚀 About Me
 
-- 💻 Learning: HTML, CSS, JavaScript  
+- 💻 Learning: HTML, CSS, JavaScript , Next,js 
 - 🌐 Exploring front-end frameworks and modern web tools  
 - 📚 Student at **SETEC Institute** combining academics and self-taught coding  
 - 📍 Based in Phnom Penh, Cambodia  
